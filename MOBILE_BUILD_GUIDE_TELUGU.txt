@@ -1,0 +1,18 @@
+మొబైల్‌తో STAR GONDWANA APK తయారు చేసే విధానం
+
+మీ దగ్గర కంప్యూటర్ లేకపోయినా GitHub Actions ద్వారా క్లౌడ్‌లో APK build చేయవచ్చు.
+
+1) మొబైల్ Chromeలో https://github.com తెరవండి. GitHub account లేకపోతే ఉచిత account సృష్టించండి.
+2) + > New repository ఎంచుకుని repository పేరు star-gondwana-app పెట్టండి. Public లేదా Private ఎంచుకుని Create repository నొక్కండి.
+3) ZIP ఫైల్‌ను ముందుగా Extract చేయండి. అందులోని STAR_GONDWANA_Android_Project ఫోల్డర్‌లోని అన్ని ఫైళ్లను GitHub repositoryలో upload చేయాలి. .github ఫోల్డర్ కూడా తప్పనిసరిగా upload చేయాలి.
+4) Upload files పేజీలో ఫైళ్లను ఎంచుకుని Commit changes నొక్కండి.
+5) Repositoryలో Actions ట్యాబ్ తెరవండి. “Build STAR GONDWANA APK” workflow ఎంచుకుని Run workflow నొక్కండి.
+6) Build పూర్తయ్యాక అదే workflow run లో Artifacts కింద STAR-GONDWANA-debug-APK డౌన్‌లోడ్ చేయండి.
+7) ZIP artifact ను ఫోన్‌లో Extract చేసి app-debug.apk ను మీ Android ఫోన్‌లో install చేయండి. ఫోన్ అడిగితే ఈ ఫైల్ మేనేజర్‌కు మాత్రమే install permission ఇవ్వండి. తెలియని ఇతర APKలను ఇన్‌స్టాల్ చేయవద్దు.
+
+గమనికలు:
+- ఈ విధానం GitHub account మరియు ఇంటర్నెట్ అవసరం చేస్తుంది.
+- GitHub Actions ఉచిత వినియోగ పరిమితులు వర్తిస్తాయి.
+- ఇది పరీక్షించడానికి debug APK మాత్రమే; Play Store release APK కాదు.
+- ఈ ZIPలోని source project మరియు workflow ద్వారా build జరుగుతుంది. APK ఇప్పటికే build అయిందని అర్థం కాదు.
+- గోండి భాషా కంటెంట్ ప్రాంతీయ భాషా నిపుణుల ధృవీకరణ తర్వాత జోడించాలి.
